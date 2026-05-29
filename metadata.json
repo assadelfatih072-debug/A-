@@ -1,0 +1,6 @@
+{
+  "name": "Thorax Anatomy MCQ Quiz",
+  "description": "A comprehensive 200 MCQ quiz application covering Thorax Anatomy including Diaphragm, Heart, Pericardium, Valves, Trachea, Mediastinum, Lung & Pleura, and Thoracic wall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
